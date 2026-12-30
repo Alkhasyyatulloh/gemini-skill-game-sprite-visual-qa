@@ -1,5 +1,9 @@
 # Game Sprite Visual Qa Skill for Gemini
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A game sprite visual QA skill for Gemini that QA-checks generated game sprites visually for consistency, readability, and defects.
 
 This game sprite visual QA is for creators and builders who use Gemini and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable game sprite visual QA workflow instead of improvising each time.
